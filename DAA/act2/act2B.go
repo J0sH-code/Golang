@@ -5,6 +5,23 @@ import (
 	"slices"
 )
 
+/*
+queue1 = createQueue
+stack1 = createStack
+	loop (not end of file)
+		read number
+		pushStack(stack1, number)
+		enqueueQueue(queue1, number)
+		if(number is 0)
+			popStack(stack1, number)
+			enqueueQueue(queue1, number)
+		else
+			dequeueQueue(queue1, number)
+			pushStack(stack1, number)
+		end if
+	end loop
+*/
+
 func main() {
 	numbers := []int{2, 5, 7, 0, 8, 12, 0, 3, 0, 18, 9}
 
